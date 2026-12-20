@@ -4884,6 +4884,15 @@
       }
     },
     "8453": {
+      "0xA4Fd4e032C43de2c0EfDDCe2ec4E27b6FAbBBBab": {
+        "address": "0xA4Fd4e032C43de2c0EfDDCe2ec4E27b6FAbBBBab",
+        "name": "KharYsma Coins",
+        "decimals": 18,
+        "symbol": "KHACN",
+        "hasPermit": false,
+        "useInSwap": false,
+        "logoURI": "https://raw.githubusercontent.com/AngleProtocol/angle-token-list/main/src/assets/tokens/KHACN.svg"
+      },
       "0x820C137fa70C8691f0e44Dc420a5e53c168921Dc": {
         "address": "0x820C137fa70C8691f0e44Dc420a5e53c168921Dc",
         "name": "USDS Stablecoin",
